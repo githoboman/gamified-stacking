@@ -1,0 +1,20 @@
+[project]
+name = "stacks-gamified"
+description = "Gamified stacking platform for Stacks blockchain"
+authors = []
+telemetry = true
+cache_dir = "./.cache"
+requirements = []
+[contracts.stacking-core]
+path = "contracts/stacking-core.clar"
+clarity_version = 2
+epoch = 2.4
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
